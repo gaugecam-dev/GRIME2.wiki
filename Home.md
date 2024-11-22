@@ -10,4 +10,7 @@ GRIME2 software facilitates the following tasks. This manual is organized around
 1. **Explore**: Exploring folders of images 
 2. **Calibrate**: Automatic pixel-to-world calibration 
 3. **Find line**: Water level detection 
-4. **Reviewing** results images and csv file
+4. **Review** results images and csv file
+![Scale_with_Line_Find_LightMode](https://github.com/user-attachments/assets/e41686e0-1d51-45fe-822b-d75d60e4b3b3)
+
+
