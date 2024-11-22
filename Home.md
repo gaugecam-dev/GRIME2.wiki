@@ -3,15 +3,15 @@ GRIME2 is software dedicated to water level monitoring using ground-based timela
 
 # The Target
 The standard calibration is an octagon shape on a white background. Examples are shown below.
-![20240704_2100_GC_KOLA](https://github.com/user-attachments/assets/80aab4ad-b3de-4f2d-9481-771176461196)
+![Target background for GRIME2 water level detection](https://github.com/user-attachments/assets/80aab4ad-b3de-4f2d-9481-771176461196)
 
 # The Software
 GRIME2 software facilitates the following tasks. This manual is organized around this workflow.
-**1. Explore**: Exploring the GRIME2 interface and folders of images 
-**2. Calibrate**: Automatic pixel-to-world calibration setup 
-**3. Find line**: Water level detection setup
-**4. Review** results images and csv file
+1. **Explore**: Exploring the GRIME2 interface and folders of images 
+2. **Calibrate**: Automatic pixel-to-world calibration setup 
+3. **Find line**: Water level detection setup
+4. **Review** results images and csv file
 
-![Scale_with_Line_Find_LightMode](https://github.com/user-attachments/assets/e41686e0-1d51-45fe-822b-d75d60e4b3b3)
+![GRIME2 User Interface](https://github.com/user-attachments/assets/e41686e0-1d51-45fe-822b-d75d60e4b3b3)
 
 
