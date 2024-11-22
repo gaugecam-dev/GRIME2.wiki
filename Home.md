@@ -14,4 +14,7 @@ GRIME2 software facilitates the following tasks. This manual is organized around
 
 ![GRIME2 User Interface](https://github.com/user-attachments/assets/e41686e0-1d51-45fe-822b-d75d60e4b3b3)
 
+# The Workflow
+While GRIME2 provides many options for exploring imagery and troubleshooting water level measurements, the typical workflow for processing images is shown below.
 
+[INSERT WORKFLOW FIGURE]
