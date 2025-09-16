@@ -5,6 +5,12 @@ GRIME2 is software dedicated to water level monitoring using ground-based timela
 The standard calibration is an octagon shape on a white background. Examples are shown below.
 ![Target background for GRIME2 water level detection](https://github.com/user-attachments/assets/80aab4ad-b3de-4f2d-9481-771176461196)
 
+Additional information relevant to the target:
+[text](url)
+[Octagon Size Requirements](https://[gaugecam.org/2023/08/08/gaugecam-stopsign-calibration-requirements/](https://gaugecam.org/2023/08/08/gaugecam-stopsign-calibration-requirements/))
+[Camera Selection](https://[gaugecam.org/2024/03/09/what-time-lapse-camera-should-i-use-for-image-based-hydrology-with-machine-learning/](https://gaugecam.org/2024/03/09/what-time-lapse-camera-should-i-use-for-image-based-hydrology-with-machine-learning/))
+
+
 # The Software
 GRIME2 software facilitates the following tasks. This manual is organized around this workflow.
 1. **[Explore](https://github.com/gaugecam-dev/GRIME2/wiki/1.-Explore)**: Exploring the GRIME2 interface and folders of images 
