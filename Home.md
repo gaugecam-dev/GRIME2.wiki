@@ -13,10 +13,10 @@ Additional information relevant to the target:
 
 # The Software
 GRIME2 software facilitates the following tasks. This manual is organized around this workflow.
-1. **[Explore](https://github.com/gaugecam-dev/GRIME2/wiki/1.-Explore)**: Exploring the GRIME2 interface and folders of images 
-2. **[Calibrate](https://github.com/gaugecam-dev/GRIME2/wiki/2.-Calibrate)**: Automatic pixel-to-world calibration setup 
-3. **[Find line](https://github.com/gaugecam-dev/GRIME2/wiki/3.-Find-Line)**: Water level detection setup
-4. **[Review](https://github.com/gaugecam-dev/GRIME2/wiki/4.-Review-and-Troubleshoot)** results images and csv file
+1. [Explore](https://github.com/gaugecam-dev/GRIME2/wiki/1.-Explore): Exploring the GRIME2 interface and folders of images 
+2. [Calibrate](https://github.com/gaugecam-dev/GRIME2/wiki/2.-Calibrate): Automatic pixel-to-world calibration setup 
+3. [Find line](https://github.com/gaugecam-dev/GRIME2/wiki/3.-Find-Line): Water level detection setup
+4. [Review](https://github.com/gaugecam-dev/GRIME2/wiki/4.-Review-and-Troubleshoot) results images and csv file
 
 ![GRIME2 User Interface](https://github.com/user-attachments/assets/e41686e0-1d51-45fe-822b-d75d60e4b3b3)
 
