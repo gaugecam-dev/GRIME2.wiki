@@ -8,7 +8,7 @@ The standard calibration is an octagon shape on a white background. Examples are
 # The Software
 GRIME2 software facilitates the following tasks. This manual is organized around this workflow.
 1. **[Explore](https://github.com/gaugecam-dev/GRIME2/wiki/1.-Explore)**: Exploring the GRIME2 interface and folders of images 
-2. **Calibrate**: Automatic pixel-to-world calibration setup 
+2. **[Calibrate](https://github.com/gaugecam-dev/GRIME2/wiki/2.-Calibrate)**: Automatic pixel-to-world calibration setup 
 3. **Find line**: Water level detection setup
 4. **Review** results images and csv file
 
