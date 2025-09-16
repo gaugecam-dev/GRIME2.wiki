@@ -6,9 +6,9 @@ The standard calibration is an octagon shape on a white background. Examples are
 ![Target background for GRIME2 water level detection](https://github.com/user-attachments/assets/80aab4ad-b3de-4f2d-9481-771176461196)
 
 Additional information relevant to the target:
-[text](url)
-[Octagon Size Requirements](https://[gaugecam.org/2023/08/08/gaugecam-stopsign-calibration-requirements/](https://gaugecam.org/2023/08/08/gaugecam-stopsign-calibration-requirements/))
-[Camera Selection](https://[gaugecam.org/2024/03/09/what-time-lapse-camera-should-i-use-for-image-based-hydrology-with-machine-learning/](https://gaugecam.org/2024/03/09/what-time-lapse-camera-should-i-use-for-image-based-hydrology-with-machine-learning/))
+* [text](url)
+* [Octagon Size Requirements](https://gaugecam.org/2023/08/08/gaugecam-stopsign-calibration-requirements/)
+* [Camera Selection](https://gaugecam.org/2024/03/09/what-time-lapse-camera-should-i-use-for-image-based-hydrology-with-machine-learning/)
 
 
 # The Software
